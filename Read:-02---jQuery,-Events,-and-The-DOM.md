@@ -66,5 +66,14 @@ Inserting new elements involves two steps:
 1: Create new elements in a jQuery object
 2: Use a method to insert the content into the page
 
+Methods include: 
+.before()
+.after()
+.prepend()
+.append()
 
+CDN = Content Delivery Network
 
+PROTOCOL RELATIVE URL: When a page loads jQuery from a CDN, the script starts with a <script> tag that tries to load the jQuery file from the CDN & the URL for the script starts with two forward slashes (not http:).
+
+The position of <script> elements can affect how quickly a web page seems to load. However, _**if you place the script at the end of the page before the closing </body> tag, it will not affect the rendering of the rest of the page.**_
