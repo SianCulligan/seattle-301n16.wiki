@@ -4,7 +4,7 @@
 
 * Heroku is a cloud platform as a service ("PaaS"). It allows you to deploy your web server. 
 
-Code snippet to create a server:
+Code snippet to create a local server:
 var http = require("http");
 
 http.createServer(function(request, response) {
@@ -14,6 +14,8 @@ http.createServer(function(request, response) {
 }).listen(3000);
 
 
+
+Steps to build out a full server through Heroku: 
 Step 1: Create your project directory. 
 Step 2: Create a server.js file inside of it.
 Step 3: Declare variables (ex: 
