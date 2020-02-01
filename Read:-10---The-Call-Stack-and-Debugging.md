@@ -14,3 +14,5 @@ Stack overflow: A stack overflow is an undesirable condition in which a particul
 The call stack is primarily used for function invocation
 
 At the most basic level, a call stack is a data structure that uses the Last In, First Out (LIFO) principle to temporarily store and manage function invocation (call).
+
+**LIFO:** When we say that the call stack, operates by the data structure principle of _Last In, First Out_, it means that the last function that gets pushed into the stack is the first to be pop out, when the function returns.
